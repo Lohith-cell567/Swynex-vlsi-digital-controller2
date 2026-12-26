@@ -32,7 +32,7 @@ Project Files
 
 - "vlsi_digital_controller.v" — Main Verilog controller module
 - "tb_vlsi_digital_controller.v" — Verilog testbench
-- "validation-results.csv" — Validation results
+- "validation-results.xlsx" — Validation results
 - "validation-evidence.png" — Simulation evidence
 - "README.md" — Project documentation
 
@@ -85,4 +85,4 @@ The simulation produced the expected outputs for all five validation cases.
 Evidence:
 
 - "validation-evidence.png" — Command Prompt screenshot showing the simulation results.
-- "validation-results.csv" — Recorded expected and observed results.
+- "validation-results.xlsx" — Recorded expected and observed results.
